@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T14:22:23.678Z",
+  "fetchedAt": "2026-11-29T14:25:39.042Z",
   "items": [
     {
       "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
@@ -8,28 +8,28 @@
       "date": "2026-11-28"
     },
     {
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
       "source": "The Decoder",
-      "date": "2026-11-27"
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Some shoppers let AI agents spend more than $ on Black Friday, Stripe data shows",
+      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "The Decoder",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "date": "2026-11-28"
     },
     {
       "title": "Where scientists draw the line on AI agents",
       "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
       "source": "Hugging Face",
       "date": "2026-11-25"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "New approach enables physically consistent AI models of chaotic systems",
-      "link": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-      "source": "MIT News",
-      "date": "2026-11-20"
     }
   ]
 }
