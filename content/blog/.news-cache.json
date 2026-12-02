@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-11-30T17:11:43.814Z",
+  "fetchedAt": "2026-12-02T00:02:49.880Z",
   "items": [
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
       "source": "TechCrunch",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "source": "The Decoder",
-      "date": "2026-11-29"
+      "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+      "link": "https://arxiv.org/abs/2611.37960",
+      "source": "arXiv ML",
+      "date": "2026-12-01"
     },
     {
-      "title": "Some shoppers let AI agents spend more than $ on Black Friday, Stripe data shows",
-      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+      "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
       "source": "The Decoder",
-      "date": "2026-11-29"
+      "date": "2026-12-01"
     },
     {
       "title": "New approach enables physically consistent AI models of chaotic systems",
@@ -26,10 +26,10 @@
       "date": "2026-11-20"
     },
     {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "link": "https://arxiv.org/abs/2611.35158",
-      "source": "arXiv AI",
-      "date": "2026-11-30"
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "date": "2026-12-01"
     }
   ]
 }
