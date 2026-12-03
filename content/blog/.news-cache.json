@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-02T00:02:49.880Z",
+  "fetchedAt": "2026-12-03T05:20:48.665Z",
   "items": [
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
-      "link": "https://arxiv.org/abs/2611.37960",
-      "source": "arXiv ML",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-      "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
       "source": "The Decoder",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "source": "The Decoder",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "date": "2026-12-02"
     },
     {
       "title": "New approach enables physically consistent AI models of chaotic systems",
       "link": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
       "source": "MIT News",
       "date": "2026-11-20"
-    },
-    {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face",
-      "date": "2026-12-01"
     }
   ]
 }
