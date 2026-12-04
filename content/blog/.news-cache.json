@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-03T05:20:48.665Z",
+  "fetchedAt": "2026-12-04T06:11:21.252Z",
   "items": [
     {
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-      "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "link": "https://arxiv.org/abs/2612.04464",
+      "source": "arXiv AI",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
       "source": "The Decoder",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
       "source": "The Decoder",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "source": "TechCrunch",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "New approach enables physically consistent AI models of chaotic systems",
-      "link": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-      "source": "MIT News",
-      "date": "2026-11-20"
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "link": "https://arxiv.org/abs/2612.04441",
+      "source": "arXiv AI",
+      "date": "2026-12-04"
     }
   ]
 }
