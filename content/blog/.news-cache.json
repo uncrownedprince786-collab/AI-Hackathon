@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-04T06:11:21.252Z",
+  "fetchedAt": "2026-12-05T14:33:19.767Z",
   "items": [
     {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "link": "https://arxiv.org/abs/2612.04464",
-      "source": "arXiv AI",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
       "source": "The Decoder",
-      "date": "2026-12-03"
+      "date": "2026-12-05"
     },
     {
-      "title": "Leading AI models are becoming increasingly difficult to monitor",
-      "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
       "source": "The Decoder",
-      "date": "2026-12-03"
+      "date": "2026-12-05"
     },
     {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-03"
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "source": "The Decoder",
+      "date": "2026-12-05"
     },
     {
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "link": "https://arxiv.org/abs/2612.04441",
-      "source": "arXiv AI",
-      "date": "2026-12-04"
+      "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "source": "The Decoder",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "source": "The Decoder",
+      "date": "2026-12-05"
     }
   ]
 }
