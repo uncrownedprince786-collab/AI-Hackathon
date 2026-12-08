@@ -1,11 +1,17 @@
 {
-  "fetchedAt": "2026-12-07T17:19:07.401Z",
+  "fetchedAt": "2026-12-08T16:56:58.638Z",
   "items": [
     {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv AI",
-      "date": "2026-12-07"
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-08"
     },
     {
       "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
@@ -14,22 +20,16 @@
       "date": "2026-12-07"
     },
     {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "date": "2026-12-07"
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "link": "https://arxiv.org/abs/2612.08245",
+      "source": "arXiv AI",
+      "date": "2026-12-08"
     },
     {
-      "title": "AI models may be building Plato's vision of one shared factual world",
-      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "source": "The Decoder",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "date": "2026-12-05"
+      "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+      "link": "https://arxiv.org/abs/2612.07986",
+      "source": "arXiv ML",
+      "date": "2026-12-08"
     }
   ]
 }
