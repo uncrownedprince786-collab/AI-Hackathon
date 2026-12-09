@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-12-08T16:56:58.638Z",
+  "fetchedAt": "2026-12-09T19:09:46.502Z",
   "items": [
     {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
       "source": "The Decoder",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-      "source": "The Decoder",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-      "link": "https://arxiv.org/abs/2612.08245",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "link": "https://arxiv.org/abs/2612.11759",
       "source": "arXiv AI",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     {
-      "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
-      "link": "https://arxiv.org/abs/2612.07986",
-      "source": "arXiv ML",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "link": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv AI",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "AgentPhone raises $ to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "source": "The Decoder",
       "date": "2026-12-08"
     }
   ]
