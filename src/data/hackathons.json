@@ -1,12 +1,12 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T11:24:43.440Z",
+    "lastUpdated": "2026-12-10T03:03:50.371Z",
     "cronSchedule": "17 */6 * * *",
     "total": 208,
     "counts": {
       "upcoming": 18,
-      "ongoing": 22,
-      "past": 168
+      "ongoing": 20,
+      "past": 170
     },
     "sources": [
       {
@@ -14,7 +14,7 @@
         "url": "https://devpost.com/hackathons",
         "ok": true,
         "fetched": 120,
-        "lastOkAt": "2026-12-09T11:24:43.440Z"
+        "lastOkAt": "2026-12-10T03:03:50.371Z"
       },
       {
         "name": "lablab.ai",
@@ -59,7 +59,7 @@
         "error": "retired — not collected on a schedule"
       }
     ],
-    "totalPrizeUsd": 33724227,
+    "totalPrizeUsd": 33728777,
     "countries": [
       {
         "country": "United States",
@@ -165,7 +165,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "prizeBreakdownPublished": false,
       "country": "Singapore",
       "claimedPrizeUsd": 24500,
@@ -287,7 +287,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 69750,
       "prizeBreakdownPublished": true
     },
@@ -557,7 +557,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 100000,
       "prizeBreakdownPublished": false,
       "country": "India"
@@ -600,7 +600,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 40000,
       "prizeBreakdownPublished": true,
       "country": "India"
@@ -718,11 +718,11 @@
       "sourceName": "Devpost",
       "sourceId": "31480",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png",
-      "participants": 803,
+      "participants": 814,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 1000,
       "prizeBreakdownPublished": true
     },
@@ -1581,7 +1581,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 50000,
       "prizeBreakdownPublished": true
     },
@@ -1675,11 +1675,11 @@
       "sourceName": "Devpost",
       "sourceId": "32082",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/891/datas/medium_square.jpg",
-      "participants": 26,
+      "participants": 28,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-03T07:24:20.060Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "country": "United States"
     },
     {
@@ -1722,7 +1722,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "country": "India"
     },
     {
@@ -1815,7 +1815,7 @@
       "featured": false,
       "invitedOnly": true,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 40000,
       "prizeBreakdownPublished": true
     },
@@ -1895,11 +1895,11 @@
       "sourceName": "Devpost",
       "sourceId": "31827",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/248/datas/medium_square.png",
-      "participants": 107,
+      "participants": 108,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-21T19:17:28.371Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31719",
@@ -1979,11 +1979,11 @@
       "sourceName": "Devpost",
       "sourceId": "32071",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/933/759/datas/medium_square.png",
-      "participants": 25,
+      "participants": 26,
       "featured": false,
       "invitedOnly": true,
       "firstSeenAt": "2026-12-08T02:01:37.847Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-30071",
@@ -2189,11 +2189,11 @@
       "sourceName": "Devpost",
       "sourceId": "32255",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/015/070/datas/medium_square.png",
-      "participants": 30,
+      "participants": 33,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-04T20:52:05.792Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31552",
@@ -2231,11 +2231,11 @@
       "sourceName": "Devpost",
       "sourceId": "31552",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/690/datas/medium_square.png",
-      "participants": 2810,
+      "participants": 2825,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-22T17:12:06.616Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-32272",
@@ -2273,11 +2273,11 @@
       "sourceName": "Devpost",
       "sourceId": "32272",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/032/433/datas/medium_square.jpg",
-      "participants": 21,
+      "participants": 27,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-09T11:24:43.440Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31893",
@@ -2315,11 +2315,11 @@
       "sourceName": "Devpost",
       "sourceId": "31893",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participants": 2641,
+      "participants": 2852,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-02T02:33:44.683Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31994",
@@ -2357,11 +2357,11 @@
       "sourceName": "Devpost",
       "sourceId": "31994",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/560/datas/medium_square.png",
-      "participants": 614,
+      "participants": 645,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T05:59:34.997Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-32026",
@@ -2399,11 +2399,11 @@
       "sourceName": "Devpost",
       "sourceId": "32026",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
-      "participants": 4804,
+      "participants": 4956,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-12T07:12:34.225Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31928",
@@ -2483,11 +2483,11 @@
       "sourceName": "Devpost",
       "sourceId": "32231",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participants": 671,
+      "participants": 697,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-25T21:42:54.900Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31393",
@@ -2565,11 +2565,11 @@
       "sourceName": "Devpost",
       "sourceId": "31642",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
-      "participants": 778,
+      "participants": 789,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-02T15:55:53.310Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31060",
@@ -2649,11 +2649,11 @@
       "sourceName": "Devpost",
       "sourceId": "31886",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/142/419/datas/medium_square.png",
-      "participants": 857,
+      "participants": 898,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-18T07:30:06.178Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31165",
@@ -3034,7 +3034,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-06T10:34:09.872Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-30744",
@@ -3101,7 +3101,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -3219,7 +3219,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-26T22:41:19.727Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31114",
@@ -3259,7 +3259,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 100,
       "prizeBreakdownPublished": true
     },
@@ -3406,11 +3406,11 @@
       "sourceName": "Devpost",
       "sourceId": "29135",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/427/203/datas/medium_square.jpeg",
-      "participants": 113,
+      "participants": 114,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 100000,
       "prizeBreakdownPublished": true
     },
@@ -3943,7 +3943,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -4200,7 +4200,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-11T19:36:49.316Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31841",
@@ -4332,11 +4332,11 @@
       "sourceName": "Devpost",
       "sourceId": "31960",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
-      "participants": 526,
+      "participants": 538,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-03T14:17:23.403Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31882",
@@ -4370,7 +4370,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-17T20:56:47.671Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31728",
@@ -4647,7 +4647,7 @@
       "slug": "build-your-first-ai-app-31907",
       "name": "Build Your First AI App",
       "description": "AI hackathon hosted on Devpost by Yasir Insights. Build Your First AI App is an AI hackathon organised by Yasir Insights, and it runs fully online. It focuses on Education, Machine Learning/AI and Web. Submissions are open until 2026-11-27. No prize pool is published on the organiser page. 31 people have registered.",
-      "status": "ongoing",
+      "status": "past",
       "mode": "online",
       "organizer": "Yasir Insights",
       "startDate": "2026-10-27",
@@ -4670,11 +4670,11 @@
       "sourceName": "Devpost",
       "sourceId": "31907",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png",
-      "participants": 1075,
+      "participants": 1084,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-28T12:56:40.233Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31826",
@@ -4963,7 +4963,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 1000000,
       "prizeBreakdownPublished": true
     },
@@ -5023,7 +5023,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 10680,
       "prizeBreakdownPublished": false
     },
@@ -5101,7 +5101,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 1247,
       "prizeBreakdownPublished": true
     },
@@ -5702,11 +5702,11 @@
       "sourceName": "Devpost",
       "sourceId": "30764",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
-      "participants": 514,
+      "participants": 515,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -6147,7 +6147,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 10000,
       "prizeBreakdownPublished": true,
       "country": "Canada"
@@ -6204,11 +6204,11 @@
       "sourceName": "Devpost",
       "sourceId": "30463",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/828/557/datas/medium_square.jpg",
-      "participants": 606,
+      "participants": 619,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 11000,
       "prizeBreakdownPublished": true,
       "country": "United States"
@@ -6314,11 +6314,11 @@
       "sourceName": "Devpost",
       "sourceId": "30789",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
-      "participants": 2060,
+      "participants": 2097,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "claimedPrizeUsd": 7800,
       "prizeBreakdownPublished": false
     },
@@ -6770,7 +6770,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-03T07:24:20.060Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "country": "Zimbabwe"
     },
     {
@@ -6813,7 +6813,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "country": "United Kingdom"
     },
     {
@@ -6937,11 +6937,11 @@
       "sourceName": "Devpost",
       "sourceId": "31612",
       "imageUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "participants": 30,
+      "participants": 31,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-15T06:33:59.735Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "country": "Singapore"
     },
     {
@@ -7375,11 +7375,11 @@
       "sourceName": "Devpost",
       "sourceId": "31572",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "participants": 8930,
+      "participants": 9136,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-27T18:02:31.468Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-30719",
@@ -7626,11 +7626,11 @@
       "sourceName": "Devpost",
       "sourceId": "32230",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
-      "participants": 207,
+      "participants": 227,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-26T21:33:36.248Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31990",
@@ -7753,11 +7753,11 @@
       "sourceName": "Devpost",
       "sourceId": "31571",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participants": 2677,
+      "participants": 2777,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-17T20:56:47.671Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31884",
@@ -7841,7 +7841,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31779",
@@ -7921,11 +7921,11 @@
       "sourceName": "Devpost",
       "sourceId": "32319",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
-      "participants": 242,
+      "participants": 284,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-04T20:52:05.792Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31549",
@@ -8093,14 +8093,14 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-24T11:03:01.915Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-32225",
       "slug": "promptwarsxsyntaxsquad-32225",
       "name": "PromptWarsXSyntaxSquad",
       "description": "AI hackathon hosted on Devpost by syntaxsquad. PromptWarsXSyntaxSquad is an AI hackathon organised by Syntaxsquad, and it runs fully online. It focuses on Beginner Friendly, Machine Learning/AI and Web. Submissions are open until 2026-12-09. The organiser announces a total prize pool of $30,000, but does not publish a cash and credits breakdown. 20 people have registered.",
-      "status": "ongoing",
+      "status": "past",
       "mode": "online",
       "organizer": "Syntaxsquad",
       "startDate": "2026-12-09",
@@ -8214,11 +8214,11 @@
       "sourceName": "Devpost",
       "sourceId": "31972",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png",
-      "participants": 1289,
+      "participants": 1303,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-08T22:07:07.783Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31776",
@@ -8382,11 +8382,11 @@
       "sourceName": "Devpost",
       "sourceId": "29914",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/medium_square.jpg",
-      "participants": 60,
+      "participants": 62,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-02T02:33:44.683Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31787",
@@ -8424,11 +8424,11 @@
       "sourceName": "Devpost",
       "sourceId": "31787",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
-      "participants": 1279,
+      "participants": 1306,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-01T13:26:42.298Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-30029",
@@ -8508,11 +8508,11 @@
       "sourceName": "Devpost",
       "sourceId": "32161",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/970/903/datas/medium_square.png",
-      "participants": 109,
+      "participants": 132,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-24T22:27:39.857Z",
-      "updatedAt": "2026-12-08T02:01:37.847Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31681",
@@ -8551,11 +8551,11 @@
       "sourceName": "Devpost",
       "sourceId": "31681",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/824/481/datas/medium_square.png",
-      "participants": 33,
+      "participants": 34,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-32308",
@@ -8568,7 +8568,7 @@
       "startDate": "2027-01-02",
       "endDate": "2027-01-17",
       "registrationDeadline": "2027-01-17",
-      "claimedPrizeUsd": 59793,
+      "claimedPrizeUsd": 64343,
       "prizeBreakdownPublished": false,
       "location": "Online",
       "prizes": [
@@ -8579,7 +8579,7 @@
           "label": "Total prize pool"
         }
       ],
-      "totalPrizeUsd": 59793,
+      "totalPrizeUsd": 64343,
       "cashPrizeUsd": 0,
       "creditPrizeUsd": 0,
       "winners": [],
@@ -8593,11 +8593,11 @@
       "sourceName": "Devpost",
       "sourceId": "32308",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
-      "participants": 19,
+      "participants": 21,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-08T18:29:35.238Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31667",
@@ -8635,11 +8635,11 @@
       "sourceName": "Devpost",
       "sourceId": "31667",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png",
-      "participants": 23389,
+      "participants": 23388,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-14T21:42:35.165Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31924",
@@ -8719,11 +8719,11 @@
       "sourceName": "Devpost",
       "sourceId": "31973",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/779/699/datas/medium_square.png",
-      "participants": 3895,
+      "participants": 3894,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31694",
@@ -8765,7 +8765,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-16T11:26:24.160Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31659",
@@ -8849,7 +8849,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-32149",
@@ -8887,11 +8887,11 @@
       "sourceName": "Devpost",
       "sourceId": "32149",
       "imageUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "participants": 20,
+      "participants": 21,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-05T20:30:47.568Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-30697",
@@ -9013,11 +9013,11 @@
       "sourceName": "Devpost",
       "sourceId": "31083",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/522/477/datas/medium_square.jpg",
-      "participants": 4283,
+      "participants": 4381,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-02T15:55:53.310Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31843",
@@ -9219,11 +9219,11 @@
       "sourceName": "Devpost",
       "sourceId": "31134",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
-      "participants": 130,
+      "participants": 134,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-24T09:55:53.438Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31172",
@@ -9423,7 +9423,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z",
+      "updatedAt": "2026-12-10T03:03:50.371Z",
       "prizeBreakdownPublished": false,
       "country": "Mexico"
     },
@@ -9634,11 +9634,11 @@
       "sourceName": "Devpost",
       "sourceId": "31222",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/540/datas/medium_square.png",
-      "participants": 242,
+      "participants": 245,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-10T05:54:23.279Z",
-      "updatedAt": "2026-12-09T11:24:43.440Z"
+      "updatedAt": "2026-12-10T03:03:50.371Z"
     },
     {
       "id": "devpost-31239",
