@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-09T19:09:46.502Z",
+  "fetchedAt": "2026-12-10T21:04:11.892Z",
   "items": [
     {
-      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-      "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-      "source": "The Decoder",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "link": "https://arxiv.org/abs/2612.11759",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "link": "https://arxiv.org/abs/2612.13974",
       "source": "arXiv AI",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "link": "https://arxiv.org/abs/2612.11826",
-      "source": "arXiv AI",
-      "date": "2026-12-09"
+      "title": "Can AI Agents Repair Patient World Models?",
+      "link": "https://arxiv.org/abs/2612.13763",
+      "source": "arXiv ML",
+      "date": "2026-12-10"
     },
     {
-      "title": "AgentPhone raises $ to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "source": "TechCrunch",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-      "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
       "source": "The Decoder",
-      "date": "2026-12-08"
+      "date": "2026-12-10"
+    },
+    {
+      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+      "source": "The Decoder",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "date": "2026-12-10"
     }
   ]
 }
