@@ -1,27 +1,27 @@
 {
-  "fetchedAt": "2026-12-10T21:04:11.892Z",
+  "fetchedAt": "2026-12-11T22:10:23.395Z",
   "items": [
     {
-      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
-      "link": "https://arxiv.org/abs/2612.13974",
-      "source": "arXiv AI",
-      "date": "2026-12-10"
+      "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+      "link": "https://arxiv.org/abs/2612.15723",
+      "source": "arXiv ML",
+      "date": "2026-12-11"
     },
     {
-      "title": "Can AI Agents Repair Patient World Models?",
-      "link": "https://arxiv.org/abs/2612.13763",
-      "source": "arXiv ML",
-      "date": "2026-12-10"
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "source": "The Decoder",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "source": "The Decoder",
+      "date": "2026-12-11"
     },
     {
       "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
       "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "source": "The Decoder",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
       "source": "The Decoder",
       "date": "2026-12-10"
     },
