@@ -1,12 +1,12 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T15:08:29.629Z",
+    "lastUpdated": "2026-12-12T09:36:24.120Z",
     "cronSchedule": "17 */6 * * *",
     "total": 210,
     "counts": {
-      "upcoming": 19,
+      "upcoming": 18,
       "ongoing": 20,
-      "past": 171
+      "past": 172
     },
     "sources": [
       {
@@ -14,7 +14,7 @@
         "url": "https://devpost.com/hackathons",
         "ok": true,
         "fetched": 120,
-        "lastOkAt": "2026-12-11T15:08:29.629Z"
+        "lastOkAt": "2026-12-12T09:36:24.120Z"
       },
       {
         "name": "lablab.ai",
@@ -59,7 +59,7 @@
         "error": "retired — not collected on a schedule"
       }
     ],
-    "totalPrizeUsd": 33794277,
+    "totalPrizeUsd": 33803277,
     "countries": [
       {
         "country": "United States",
@@ -165,7 +165,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "prizeBreakdownPublished": false,
       "country": "Singapore",
       "claimedPrizeUsd": 24500,
@@ -283,11 +283,11 @@
       "sourceName": "Devpost",
       "sourceId": "31302",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/288/985/datas/medium_square.png",
-      "participants": 35796,
+      "participants": 35797,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 69750,
       "prizeBreakdownPublished": true
     },
@@ -557,7 +557,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 100000,
       "prizeBreakdownPublished": false,
       "country": "India"
@@ -600,7 +600,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 40000,
       "prizeBreakdownPublished": true,
       "country": "India"
@@ -718,11 +718,11 @@
       "sourceName": "Devpost",
       "sourceId": "31480",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png",
-      "participants": 831,
+      "participants": 847,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 1000,
       "prizeBreakdownPublished": true
     },
@@ -1581,7 +1581,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 50000,
       "prizeBreakdownPublished": true
     },
@@ -1675,11 +1675,11 @@
       "sourceName": "Devpost",
       "sourceId": "32320",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/122/197/datas/medium_square.png",
-      "participants": 25,
+      "participants": 28,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-10T22:47:13.556Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "India"
     },
     {
@@ -1718,11 +1718,11 @@
       "sourceName": "Devpost",
       "sourceId": "32082",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/891/datas/medium_square.jpg",
-      "participants": 29,
+      "participants": 32,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-03T07:24:20.060Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "United States"
     },
     {
@@ -1761,11 +1761,11 @@
       "sourceName": "Devpost",
       "sourceId": "32042",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/796/876/datas/medium_square.png",
-      "participants": 829,
+      "participants": 830,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "India"
     },
     {
@@ -1858,7 +1858,7 @@
       "featured": false,
       "invitedOnly": true,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 40000,
       "prizeBreakdownPublished": true
     },
@@ -1938,11 +1938,11 @@
       "sourceName": "Devpost",
       "sourceId": "31827",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/248/datas/medium_square.png",
-      "participants": 113,
+      "participants": 114,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-21T19:17:28.371Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31719",
@@ -2022,11 +2022,11 @@
       "sourceName": "Devpost",
       "sourceId": "32071",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/933/759/datas/medium_square.png",
-      "participants": 36,
+      "participants": 41,
       "featured": false,
       "invitedOnly": true,
       "firstSeenAt": "2026-12-08T02:01:37.847Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-30071",
@@ -2232,11 +2232,11 @@
       "sourceName": "Devpost",
       "sourceId": "32255",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/015/070/datas/medium_square.png",
-      "participants": 35,
+      "participants": 38,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-04T20:52:05.792Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31552",
@@ -2274,18 +2274,18 @@
       "sourceName": "Devpost",
       "sourceId": "31552",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/690/datas/medium_square.png",
-      "participants": 2861,
+      "participants": 2871,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-22T17:12:06.616Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-32272",
       "slug": "ai-sprouts-winter-hackathon-32272",
       "name": "AI Sprouts Winter Hackathon",
       "description": "AI hackathon hosted on Devpost by AI Sprouts. AI Sprouts Winter Hackathon is an AI hackathon organised by AI Sprouts, and it runs fully online. It focuses on Beginner Friendly, Machine Learning/AI and Web. Submissions are open until 2026-12-13. The organiser announces a total prize pool of $100, but does not publish a cash and credits breakdown. 21 people have registered.",
-      "status": "upcoming",
+      "status": "ongoing",
       "mode": "online",
       "organizer": "AI Sprouts",
       "startDate": "2026-12-12",
@@ -2316,11 +2316,11 @@
       "sourceName": "Devpost",
       "sourceId": "32272",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/032/433/datas/medium_square.jpg",
-      "participants": 40,
+      "participants": 47,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-09T11:24:43.440Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31893",
@@ -2358,11 +2358,11 @@
       "sourceName": "Devpost",
       "sourceId": "31893",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
-      "participants": 3251,
+      "participants": 3444,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-02T02:33:44.683Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31994",
@@ -2404,7 +2404,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T05:59:34.997Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-32026",
@@ -2442,11 +2442,11 @@
       "sourceName": "Devpost",
       "sourceId": "32026",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
-      "participants": 5290,
+      "participants": 5437,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-12T07:12:34.225Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31928",
@@ -2526,11 +2526,11 @@
       "sourceName": "Devpost",
       "sourceId": "32231",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/medium_square.png",
-      "participants": 760,
+      "participants": 779,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-25T21:42:54.900Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31393",
@@ -2577,7 +2577,7 @@
       "slug": "aws-msp-ai-hackathon-31642",
       "name": "AWS MSP AI Hackathon",
       "description": "AI hackathon hosted on Devpost by AWS. AWS MSP AI Hackathon is an AI hackathon organised by AWS, and it runs fully online. It focuses on Machine Learning/AI, Productivity and Web. Submissions are open until 2026-12-11. The organiser announces a total prize pool of $64,000, but does not publish a cash and credits breakdown. 1 people have registered.",
-      "status": "ongoing",
+      "status": "past",
       "mode": "online",
       "organizer": "AWS",
       "startDate": "2026-11-02",
@@ -2608,11 +2608,11 @@
       "sourceName": "Devpost",
       "sourceId": "31642",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
-      "participants": 822,
+      "participants": 837,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-02T15:55:53.310Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31060",
@@ -2692,11 +2692,11 @@
       "sourceName": "Devpost",
       "sourceId": "31886",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/142/419/datas/medium_square.png",
-      "participants": 987,
+      "participants": 1028,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-18T07:30:06.178Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31165",
@@ -3077,7 +3077,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-06T10:34:09.872Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-30744",
@@ -3144,7 +3144,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -3262,7 +3262,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-26T22:41:19.727Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31114",
@@ -3302,7 +3302,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 100,
       "prizeBreakdownPublished": true
     },
@@ -3453,7 +3453,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 100000,
       "prizeBreakdownPublished": true
     },
@@ -3986,7 +3986,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -4243,7 +4243,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-11T19:36:49.316Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31841",
@@ -4375,11 +4375,11 @@
       "sourceName": "Devpost",
       "sourceId": "31960",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
-      "participants": 565,
+      "participants": 573,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-03T14:17:23.403Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31882",
@@ -4413,7 +4413,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-17T20:56:47.671Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31728",
@@ -4717,7 +4717,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-28T12:56:40.233Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31826",
@@ -4858,6 +4858,144 @@
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
       "updatedAt": "2026-11-11T06:24:03.158Z",
       "claimedPrizeUsd": 15000,
+      "prizeBreakdownPublished": true
+    },
+    {
+      "id": "devpost-30350",
+      "slug": "hack-apertus-30350",
+      "name": "Hack Apertus",
+      "description": "This Online hackathon is an invitation to spend just over two weeks building with Apertus, Switzerland's fully open LLM. From 1–16 October, builders everywhere gather online to push Apertus 1.5 further. And, you're invited. If you care about open and trustworthy AI that anyone can use, this is your place. You'll work with both the 8B and 70B models, backed by our partners CSCS and Phoeniqs, and experienced mentors alongside you. Everything you ship stays open and reusable.The strongest projects advances to the Grand Finals in May 2027 in St. Gallen, Switzerland where you'll compete for the Main «Hack Apertus» Award. 🎯🎯 TRACKS & CHALLENGES 🎯 TRACK 1 - APERTUS READINESS is about improving the model.1 A: Red-Teaming Apertus1 B: Swiss Voices🎯TRACK 2 - APERTUS ADOPTION is about showing what the model can do. 2 A: Academia Challenges2 B: Own Project👉🏼 All challenge descriptions can be found in our Getting Started Guide (1 OCT, 12:00). 📅 FIRST STEPS & TIMELINE a) Join our Discord, our main comms channelb) Find team mates on Discord if you don't work solo (1-5 allowed)c) 1. OCT, 12:00 CEST: Tracks and Challenges are releasedd) Book a session with one of our mentorse) Check for Onlin",
+      "status": "past",
+      "mode": "in-person",
+      "organizer": "aiLights Association",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-16",
+      "registrationDeadline": "2026-10-16",
+      "location": "Grand Finals 2027",
+      "prizes": [
+        {
+          "amount": 2670,
+          "currency": "USD",
+          "type": "credits",
+          "label": "Hack Apertus Online - Winner Red-Teaming"
+        },
+        {
+          "amount": 2670,
+          "currency": "USD",
+          "type": "credits",
+          "label": "Hack Apertus Online - Winner Swiss Voices"
+        },
+        {
+          "amount": 2670,
+          "currency": "USD",
+          "type": "credits",
+          "label": "Hack Apertus Online - Winner Apertus Adoption: Academia"
+        },
+        {
+          "amount": 2670,
+          "currency": "USD",
+          "type": "credits",
+          "label": "Hack Apertus Online - Winner Apertus Adoption: Own project"
+        }
+      ],
+      "totalPrizeUsd": 10680,
+      "cashPrizeUsd": 0,
+      "creditPrizeUsd": 10680,
+      "winners": [],
+      "tags": [
+        "Education",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "officialUrl": "https://hackapertus.devpost.com/",
+      "sourceUrl": "https://hackapertus.devpost.com/",
+      "sourceName": "Devpost",
+      "sourceId": "30350",
+      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/992/867/datas/medium_square.png",
+      "participants": 911,
+      "featured": false,
+      "invitedOnly": false,
+      "firstSeenAt": "2026-10-05T11:50:43.719Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
+      "claimedPrizeUsd": 10680,
+      "prizeBreakdownPublished": false
+    },
+    {
+      "id": "devpost-30851",
+      "slug": "compsphere-12-30851",
+      "name": "COMPSPHERE 12",
+      "description": "HACKSPHERE 2026 is the flagship international hackathon of Computer Science Atmosphere (COMPSPHERE), organized by the Student Executive Board (BEM) of the Faculty of Computer Science at President University. This year, we invite visionary minds to explore our grand theme: \"Web3 Innovation\". The challenge is to move beyond conventional centralized applications by integrating core Web3 elements (such as decentralized authentication, advanced cryptography, immutable databases, or smart contracts) to solve rigorously validated real-world problems. (Note: Creating crypto tokens or DeFi instruments is NOT required). Teams are highly encouraged to build Hybrid Tech Stacks by blending Web2 architecture with Web3 elements and Artificial Intelligence (AI). This is a Two-Phase Hybrid competition: Phase 1 (Online Preliminaries - The Filtering): A 100% conceptual round focusing on research sharpness and technical strategy. No programming code is required yet. Teams must submit a comprehensive, data-driven Idea Proposal (PDF) via Devpost. Phase 2 (Offline Execution - The 24-Hour Final): Only the Top 30 teams will advance to a grueling 24-hour coding marathon and Live Pitching session. Teams must",
+      "status": "past",
+      "mode": "online",
+      "organizer": "President University",
+      "startDate": "2026-08-03",
+      "endDate": "2026-09-30",
+      "registrationDeadline": "2026-09-30",
+      "location": "Online",
+      "prizes": [
+        {
+          "amount": 500,
+          "currency": "USD",
+          "type": "cash",
+          "label": "Grand Prize"
+        },
+        {
+          "amount": 312,
+          "currency": "USD",
+          "type": "cash",
+          "label": "1st Runner Up"
+        },
+        {
+          "amount": 187,
+          "currency": "USD",
+          "type": "cash",
+          "label": "2nd Runner Up"
+        },
+        {
+          "amount": 62,
+          "currency": "USD",
+          "type": "cash",
+          "label": "Public's Favourite"
+        },
+        {
+          "amount": 62,
+          "currency": "USD",
+          "type": "cash",
+          "label": "Best Pitching"
+        },
+        {
+          "amount": 62,
+          "currency": "USD",
+          "type": "cash",
+          "label": "Best Innovative Web3"
+        },
+        {
+          "amount": 62,
+          "currency": "USD",
+          "type": "cash",
+          "label": "Best High School"
+        }
+      ],
+      "totalPrizeUsd": 1247,
+      "cashPrizeUsd": 1247,
+      "creditPrizeUsd": 0,
+      "winners": [],
+      "tags": [
+        "Blockchain",
+        "Machine Learning/AI",
+        "Cybersecurity"
+      ],
+      "officialUrl": "https://compsphere12.devpost.com/",
+      "sourceUrl": "https://compsphere12.devpost.com/",
+      "sourceName": "Devpost",
+      "sourceId": "30851",
+      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/170/129/datas/medium_square.jpeg",
+      "participants": 585,
+      "featured": false,
+      "invitedOnly": false,
+      "firstSeenAt": "2026-10-05T11:50:43.719Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
+      "claimedPrizeUsd": 1247,
       "prizeBreakdownPublished": true
     },
     {
@@ -5008,144 +5146,6 @@
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
       "updatedAt": "2026-12-11T15:08:29.629Z",
       "claimedPrizeUsd": 1000000,
-      "prizeBreakdownPublished": true
-    },
-    {
-      "id": "devpost-30350",
-      "slug": "hack-apertus-30350",
-      "name": "Hack Apertus",
-      "description": "This Online hackathon is an invitation to spend just over two weeks building with Apertus, Switzerland's fully open LLM. From 1–16 October, builders everywhere gather online to push Apertus 1.5 further. And, you're invited. If you care about open and trustworthy AI that anyone can use, this is your place. You'll work with both the 8B and 70B models, backed by our partners CSCS and Phoeniqs, and experienced mentors alongside you. Everything you ship stays open and reusable.The strongest projects advances to the Grand Finals in May 2027 in St. Gallen, Switzerland where you'll compete for the Main «Hack Apertus» Award. 🎯🎯 TRACKS & CHALLENGES 🎯 TRACK 1 - APERTUS READINESS is about improving the model.1 A: Red-Teaming Apertus1 B: Swiss Voices🎯TRACK 2 - APERTUS ADOPTION is about showing what the model can do. 2 A: Academia Challenges2 B: Own Project👉🏼 All challenge descriptions can be found in our Getting Started Guide (1 OCT, 12:00). 📅 FIRST STEPS & TIMELINE a) Join our Discord, our main comms channelb) Find team mates on Discord if you don't work solo (1-5 allowed)c) 1. OCT, 12:00 CEST: Tracks and Challenges are releasedd) Book a session with one of our mentorse) Check for Onlin",
-      "status": "past",
-      "mode": "in-person",
-      "organizer": "aiLights Association",
-      "startDate": "2026-10-01",
-      "endDate": "2026-10-16",
-      "registrationDeadline": "2026-10-16",
-      "location": "Grand Finals 2027",
-      "prizes": [
-        {
-          "amount": 2670,
-          "currency": "USD",
-          "type": "credits",
-          "label": "Hack Apertus Online - Winner Red-Teaming"
-        },
-        {
-          "amount": 2670,
-          "currency": "USD",
-          "type": "credits",
-          "label": "Hack Apertus Online - Winner Swiss Voices"
-        },
-        {
-          "amount": 2670,
-          "currency": "USD",
-          "type": "credits",
-          "label": "Hack Apertus Online - Winner Apertus Adoption: Academia"
-        },
-        {
-          "amount": 2670,
-          "currency": "USD",
-          "type": "credits",
-          "label": "Hack Apertus Online - Winner Apertus Adoption: Own project"
-        }
-      ],
-      "totalPrizeUsd": 10680,
-      "cashPrizeUsd": 0,
-      "creditPrizeUsd": 10680,
-      "winners": [],
-      "tags": [
-        "Education",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "officialUrl": "https://hackapertus.devpost.com/",
-      "sourceUrl": "https://hackapertus.devpost.com/",
-      "sourceName": "Devpost",
-      "sourceId": "30350",
-      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/992/867/datas/medium_square.png",
-      "participants": 911,
-      "featured": false,
-      "invitedOnly": false,
-      "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
-      "claimedPrizeUsd": 10680,
-      "prizeBreakdownPublished": false
-    },
-    {
-      "id": "devpost-30851",
-      "slug": "compsphere-12-30851",
-      "name": "COMPSPHERE 12",
-      "description": "HACKSPHERE 2026 is the flagship international hackathon of Computer Science Atmosphere (COMPSPHERE), organized by the Student Executive Board (BEM) of the Faculty of Computer Science at President University. This year, we invite visionary minds to explore our grand theme: \"Web3 Innovation\". The challenge is to move beyond conventional centralized applications by integrating core Web3 elements (such as decentralized authentication, advanced cryptography, immutable databases, or smart contracts) to solve rigorously validated real-world problems. (Note: Creating crypto tokens or DeFi instruments is NOT required). Teams are highly encouraged to build Hybrid Tech Stacks by blending Web2 architecture with Web3 elements and Artificial Intelligence (AI). This is a Two-Phase Hybrid competition: Phase 1 (Online Preliminaries - The Filtering): A 100% conceptual round focusing on research sharpness and technical strategy. No programming code is required yet. Teams must submit a comprehensive, data-driven Idea Proposal (PDF) via Devpost. Phase 2 (Offline Execution - The 24-Hour Final): Only the Top 30 teams will advance to a grueling 24-hour coding marathon and Live Pitching session. Teams must",
-      "status": "past",
-      "mode": "online",
-      "organizer": "President University",
-      "startDate": "2026-08-03",
-      "endDate": "2026-09-30",
-      "registrationDeadline": "2026-09-30",
-      "location": "Online",
-      "prizes": [
-        {
-          "amount": 500,
-          "currency": "USD",
-          "type": "cash",
-          "label": "Grand Prize"
-        },
-        {
-          "amount": 312,
-          "currency": "USD",
-          "type": "cash",
-          "label": "1st Runner Up"
-        },
-        {
-          "amount": 187,
-          "currency": "USD",
-          "type": "cash",
-          "label": "2nd Runner Up"
-        },
-        {
-          "amount": 62,
-          "currency": "USD",
-          "type": "cash",
-          "label": "Public's Favourite"
-        },
-        {
-          "amount": 62,
-          "currency": "USD",
-          "type": "cash",
-          "label": "Best Pitching"
-        },
-        {
-          "amount": 62,
-          "currency": "USD",
-          "type": "cash",
-          "label": "Best Innovative Web3"
-        },
-        {
-          "amount": 62,
-          "currency": "USD",
-          "type": "cash",
-          "label": "Best High School"
-        }
-      ],
-      "totalPrizeUsd": 1247,
-      "cashPrizeUsd": 1247,
-      "creditPrizeUsd": 0,
-      "winners": [],
-      "tags": [
-        "Blockchain",
-        "Machine Learning/AI",
-        "Cybersecurity"
-      ],
-      "officialUrl": "https://compsphere12.devpost.com/",
-      "sourceUrl": "https://compsphere12.devpost.com/",
-      "sourceName": "Devpost",
-      "sourceId": "30851",
-      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/170/129/datas/medium_square.jpeg",
-      "participants": 585,
-      "featured": false,
-      "invitedOnly": false,
-      "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
-      "claimedPrizeUsd": 1247,
       "prizeBreakdownPublished": true
     },
     {
@@ -5745,11 +5745,11 @@
       "sourceName": "Devpost",
       "sourceId": "30764",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
-      "participants": 521,
+      "participants": 525,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "prizeBreakdownPublished": false
     },
     {
@@ -6190,7 +6190,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 10000,
       "prizeBreakdownPublished": true,
       "country": "Canada"
@@ -6247,11 +6247,11 @@
       "sourceName": "Devpost",
       "sourceId": "30463",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/828/557/datas/medium_square.jpg",
-      "participants": 644,
+      "participants": 658,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 11000,
       "prizeBreakdownPublished": true,
       "country": "United States"
@@ -6357,11 +6357,11 @@
       "sourceName": "Devpost",
       "sourceId": "30789",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
-      "participants": 2184,
+      "participants": 2220,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "claimedPrizeUsd": 7800,
       "prizeBreakdownPublished": false
     },
@@ -6813,7 +6813,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-03T07:24:20.060Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "Zimbabwe"
     },
     {
@@ -6856,7 +6856,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "United Kingdom"
     },
     {
@@ -6980,11 +6980,11 @@
       "sourceName": "Devpost",
       "sourceId": "31612",
       "imageUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "participants": 31,
+      "participants": 32,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-15T06:33:59.735Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "country": "Singapore"
     },
     {
@@ -7418,11 +7418,11 @@
       "sourceName": "Devpost",
       "sourceId": "31572",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
-      "participants": 9571,
+      "participants": 9753,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-27T18:02:31.468Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-30719",
@@ -7669,11 +7669,11 @@
       "sourceName": "Devpost",
       "sourceId": "32230",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
-      "participants": 283,
+      "participants": 308,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-26T21:33:36.248Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31990",
@@ -7796,11 +7796,11 @@
       "sourceName": "Devpost",
       "sourceId": "31571",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
-      "participants": 2963,
+      "participants": 3056,
       "featured": true,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-17T20:56:47.671Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31884",
@@ -7880,11 +7880,11 @@
       "sourceName": "Devpost",
       "sourceId": "31722",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/959/088/datas/medium_square.jpg",
-      "participants": 64,
+      "participants": 66,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31779",
@@ -7964,11 +7964,11 @@
       "sourceName": "Devpost",
       "sourceId": "32319",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/medium_square.png",
-      "participants": 399,
+      "participants": 447,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-04T20:52:05.792Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31549",
@@ -8136,7 +8136,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-24T11:03:01.915Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-32225",
@@ -8257,11 +8257,11 @@
       "sourceName": "Devpost",
       "sourceId": "31972",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png",
-      "participants": 1345,
+      "participants": 1368,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-08T22:07:07.783Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31776",
@@ -8397,8 +8397,8 @@
       "status": "upcoming",
       "mode": "online",
       "organizer": "Women in Data",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-18",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-23",
       "registrationDeadline": "2026-12-18",
       "claimedPrizeUsd": 500,
       "prizeBreakdownPublished": false,
@@ -8425,11 +8425,11 @@
       "sourceName": "Devpost",
       "sourceId": "29914",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/medium_square.jpg",
-      "participants": 73,
+      "participants": 76,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-02T02:33:44.683Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31787",
@@ -8467,11 +8467,11 @@
       "sourceName": "Devpost",
       "sourceId": "31787",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
-      "participants": 1366,
+      "participants": 1413,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-01T13:26:42.298Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-30029",
@@ -8551,11 +8551,53 @@
       "sourceName": "Devpost",
       "sourceId": "32161",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/970/903/datas/medium_square.png",
-      "participants": 162,
+      "participants": 177,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-24T22:27:39.857Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
+    },
+    {
+      "id": "devpost-32308",
+      "slug": "frostbyte-32308",
+      "name": "FrostByte",
+      "description": "AI hackathon hosted on Devpost by FrostByte. FrostByte is an AI hackathon organised by FrostByte, and it runs fully online. It focuses on Health, Machine Learning/AI and Beginner Friendly. Submissions are open until 2027-01-17. The organiser announces a total prize pool of $59,793, but does not publish a cash and credits breakdown. 19 people have registered.",
+      "status": "upcoming",
+      "mode": "online",
+      "organizer": "FrostByte",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-17",
+      "registrationDeadline": "2027-01-17",
+      "claimedPrizeUsd": 73343,
+      "prizeBreakdownPublished": false,
+      "location": "Online",
+      "prizes": [
+        {
+          "amount": 59793,
+          "currency": "USD",
+          "type": "other",
+          "label": "Total prize pool"
+        }
+      ],
+      "totalPrizeUsd": 73343,
+      "cashPrizeUsd": 0,
+      "creditPrizeUsd": 0,
+      "winners": [],
+      "tags": [
+        "Health",
+        "Machine Learning/AI",
+        "Beginner Friendly"
+      ],
+      "officialUrl": "https://frost-byte.devpost.com/",
+      "sourceUrl": "https://frost-byte.devpost.com/",
+      "sourceName": "Devpost",
+      "sourceId": "32308",
+      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
+      "participants": 38,
+      "featured": false,
+      "invitedOnly": false,
+      "firstSeenAt": "2026-12-08T18:29:35.238Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31681",
@@ -8594,95 +8636,11 @@
       "sourceName": "Devpost",
       "sourceId": "31681",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/824/481/datas/medium_square.png",
-      "participants": 34,
+      "participants": 35,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-07T21:51:53.340Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
-    },
-    {
-      "id": "devpost-32308",
-      "slug": "frostbyte-32308",
-      "name": "FrostByte",
-      "description": "AI hackathon hosted on Devpost by FrostByte. FrostByte is an AI hackathon organised by FrostByte, and it runs fully online. It focuses on Health, Machine Learning/AI and Beginner Friendly. Submissions are open until 2027-01-17. The organiser announces a total prize pool of $59,793, but does not publish a cash and credits breakdown. 19 people have registered.",
-      "status": "upcoming",
-      "mode": "online",
-      "organizer": "FrostByte",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-17",
-      "registrationDeadline": "2027-01-17",
-      "claimedPrizeUsd": 64343,
-      "prizeBreakdownPublished": false,
-      "location": "Online",
-      "prizes": [
-        {
-          "amount": 59793,
-          "currency": "USD",
-          "type": "other",
-          "label": "Total prize pool"
-        }
-      ],
-      "totalPrizeUsd": 64343,
-      "cashPrizeUsd": 0,
-      "creditPrizeUsd": 0,
-      "winners": [],
-      "tags": [
-        "Health",
-        "Machine Learning/AI",
-        "Beginner Friendly"
-      ],
-      "officialUrl": "https://frost-byte.devpost.com/",
-      "sourceUrl": "https://frost-byte.devpost.com/",
-      "sourceName": "Devpost",
-      "sourceId": "32308",
-      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
-      "participants": 29,
-      "featured": false,
-      "invitedOnly": false,
-      "firstSeenAt": "2026-12-08T18:29:35.238Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
-    },
-    {
-      "id": "devpost-31667",
-      "slug": "kiroween-2026-31667",
-      "name": "Kiroween 2026",
-      "description": "AI hackathon hosted on Devpost by Kiro. Kiroween 2026 is an AI hackathon organised by Kiro, and it runs fully online. It focuses on Beginner Friendly, Machine Learning/AI and Open Ended. Submissions are open until 2026-12-04. The organiser announces a total prize pool of $100,000, but does not publish a cash and credits breakdown. 3 people have registered.",
-      "status": "past",
-      "mode": "online",
-      "organizer": "Kiro",
-      "startDate": "2026-10-30",
-      "endDate": "2026-12-04",
-      "registrationDeadline": "2026-12-04",
-      "claimedPrizeUsd": 100000,
-      "prizeBreakdownPublished": false,
-      "location": "Online",
-      "prizes": [
-        {
-          "amount": 100000,
-          "currency": "USD",
-          "type": "other",
-          "label": "Total prize pool"
-        }
-      ],
-      "totalPrizeUsd": 100000,
-      "cashPrizeUsd": 0,
-      "creditPrizeUsd": 0,
-      "winners": [],
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "officialUrl": "https://kiroween.devpost.com/",
-      "sourceUrl": "https://kiroween.devpost.com/",
-      "sourceName": "Devpost",
-      "sourceId": "31667",
-      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png",
-      "participants": 23388,
-      "featured": false,
-      "invitedOnly": false,
-      "firstSeenAt": "2026-10-14T21:42:35.165Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31924",
@@ -8720,11 +8678,53 @@
       "sourceName": "Devpost",
       "sourceId": "31924",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/734/193/datas/medium_square.jpg",
-      "participants": 12,
+      "participants": 88,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-23T07:40:57.637Z",
-      "updatedAt": "2026-11-24T22:27:39.857Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
+    },
+    {
+      "id": "devpost-31667",
+      "slug": "kiroween-2026-31667",
+      "name": "Kiroween 2026",
+      "description": "AI hackathon hosted on Devpost by Kiro. Kiroween 2026 is an AI hackathon organised by Kiro, and it runs fully online. It focuses on Beginner Friendly, Machine Learning/AI and Open Ended. Submissions are open until 2026-12-04. The organiser announces a total prize pool of $100,000, but does not publish a cash and credits breakdown. 3 people have registered.",
+      "status": "past",
+      "mode": "online",
+      "organizer": "Kiro",
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-04",
+      "registrationDeadline": "2026-12-04",
+      "claimedPrizeUsd": 100000,
+      "prizeBreakdownPublished": false,
+      "location": "Online",
+      "prizes": [
+        {
+          "amount": 100000,
+          "currency": "USD",
+          "type": "other",
+          "label": "Total prize pool"
+        }
+      ],
+      "totalPrizeUsd": 100000,
+      "cashPrizeUsd": 0,
+      "creditPrizeUsd": 0,
+      "winners": [],
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "officialUrl": "https://kiroween.devpost.com/",
+      "sourceUrl": "https://kiroween.devpost.com/",
+      "sourceName": "Devpost",
+      "sourceId": "31667",
+      "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png",
+      "participants": 23387,
+      "featured": false,
+      "invitedOnly": false,
+      "firstSeenAt": "2026-10-14T21:42:35.165Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-32228",
@@ -8762,11 +8762,11 @@
       "sourceName": "Devpost",
       "sourceId": "32228",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/116/897/datas/medium_square.png",
-      "participants": 129,
+      "participants": 158,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-12-10T22:47:13.556Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31973",
@@ -8808,7 +8808,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31694",
@@ -8850,7 +8850,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-16T11:26:24.160Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31659",
@@ -8934,7 +8934,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-10T19:44:47.988Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-32149",
@@ -9098,11 +9098,11 @@
       "sourceName": "Devpost",
       "sourceId": "31083",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/522/477/datas/medium_square.jpg",
-      "participants": 4618,
+      "participants": 4721,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-02T15:55:53.310Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31843",
@@ -9304,11 +9304,11 @@
       "sourceName": "Devpost",
       "sourceId": "31134",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
-      "participants": 147,
+      "participants": 154,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-11-24T09:55:53.438Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31172",
@@ -9508,7 +9508,7 @@
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-05T11:50:43.719Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z",
+      "updatedAt": "2026-12-12T09:36:24.120Z",
       "prizeBreakdownPublished": false,
       "country": "Mexico"
     },
@@ -9719,11 +9719,11 @@
       "sourceName": "Devpost",
       "sourceId": "31222",
       "imageUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/540/datas/medium_square.png",
-      "participants": 256,
+      "participants": 262,
       "featured": false,
       "invitedOnly": false,
       "firstSeenAt": "2026-10-10T05:54:23.279Z",
-      "updatedAt": "2026-12-11T15:08:29.629Z"
+      "updatedAt": "2026-12-12T09:36:24.120Z"
     },
     {
       "id": "devpost-31239",
