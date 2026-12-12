@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-11T22:10:23.395Z",
+  "fetchedAt": "2026-12-12T20:54:24.054Z",
   "items": [
     {
-      "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
-      "link": "https://arxiv.org/abs/2612.15723",
-      "source": "arXiv ML",
-      "date": "2026-12-11"
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "source": "The Decoder",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "source": "The Decoder",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source": "The Decoder",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "date": "2026-12-12"
     },
     {
       "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
       "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
       "source": "The Decoder",
       "date": "2026-12-11"
-    },
-    {
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "source": "The Decoder",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "source": "The Decoder",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "date": "2026-12-10"
     }
   ]
 }
