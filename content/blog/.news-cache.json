@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2026-12-12T20:54:24.054Z",
+  "fetchedAt": "2026-12-13T20:06:33.685Z",
   "items": [
+    {
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "source": "The Decoder",
+      "date": "2026-12-13"
+    },
     {
       "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
       "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
@@ -14,22 +20,16 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "source": "The Decoder",
-      "date": "2026-12-12"
-    },
-    {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "TechCrunch",
       "date": "2026-12-12"
     },
     {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "source": "The Decoder",
-      "date": "2026-12-11"
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "date": "2026-12-10"
     }
   ]
 }
