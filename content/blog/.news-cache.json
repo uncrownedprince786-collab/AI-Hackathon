@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-13T20:06:33.685Z",
+  "fetchedAt": "2026-12-14T23:00:06.164Z",
   "items": [
     {
-      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "source": "The Decoder",
-      "date": "2026-12-13"
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "link": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv AI",
+      "date": "2026-12-14"
     },
     {
-      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
       "source": "The Decoder",
-      "date": "2026-12-12"
+      "date": "2026-12-14"
     },
     {
-      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+      "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
       "source": "The Decoder",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "date": "2026-12-12"
+      "date": "2026-12-14"
     },
     {
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
       "source": "MIT News",
       "date": "2026-12-10"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "link": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv AI",
+      "date": "2026-12-14"
     }
   ]
 }
