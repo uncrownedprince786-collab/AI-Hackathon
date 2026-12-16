@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-14T23:00:06.164Z",
+  "fetchedAt": "2026-12-16T01:24:23.459Z",
   "items": [
     {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "link": "https://arxiv.org/abs/2612.17405",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "link": "https://arxiv.org/abs/2612.19067",
       "source": "arXiv AI",
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "source": "The Decoder",
-      "date": "2026-12-14"
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "date": "2026-12-15"
     },
     {
-      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-      "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-      "source": "The Decoder",
-      "date": "2026-12-14"
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch",
+      "date": "2026-12-15"
     },
     {
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
       "source": "MIT News",
       "date": "2026-12-10"
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "link": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv AI",
-      "date": "2026-12-14"
     }
   ]
 }
