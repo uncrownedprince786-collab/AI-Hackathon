@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-16T01:24:23.459Z",
+  "fetchedAt": "2026-12-17T11:48:21.016Z",
   "items": [
     {
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "link": "https://arxiv.org/abs/2612.19067",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "link": "https://arxiv.org/abs/2612.25160",
       "source": "arXiv AI",
-      "date": "2026-12-15"
+      "date": "2026-12-17"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "date": "2026-12-15"
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "link": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv AI",
+      "date": "2026-12-17"
     },
     {
-      "title": "AI agents are running into a busywork problem",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch",
-      "date": "2026-12-15"
+      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+      "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "source": "The Decoder",
+      "date": "2026-12-17"
     },
     {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "date": "2026-12-10"
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "source": "The Decoder",
+      "date": "2026-12-16"
     }
   ]
 }
