@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-17T11:48:21.016Z",
+  "fetchedAt": "2026-12-18T11:29:08.152Z",
   "items": [
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "link": "https://arxiv.org/abs/2612.25160",
-      "source": "arXiv AI",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "link": "https://arxiv.org/abs/2612.25177",
-      "source": "arXiv AI",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-      "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
       "source": "The Decoder",
       "date": "2026-12-17"
     },
     {
-      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "link": "https://arxiv.org/abs/2612.27320",
+      "source": "arXiv AI",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
       "source": "The Decoder",
-      "date": "2026-12-16"
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "link": "https://arxiv.org/abs/2612.27557",
+      "source": "arXiv AI",
+      "date": "2026-12-18"
     }
   ]
 }
