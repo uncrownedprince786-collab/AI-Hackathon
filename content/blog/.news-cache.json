@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-19T10:54:21.034Z",
+  "fetchedAt": "2026-12-20T10:57:39.584Z",
   "items": [
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "date": "2026-12-18"
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "source": "The Decoder",
+      "date": "2026-12-19"
     },
     {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "date": "2026-12-10"
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "source": "The Decoder",
+      "date": "2026-12-20"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "date": "2026-12-18"
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder",
+      "date": "2026-12-19"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-18"
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "source": "The Decoder",
+      "date": "2026-12-19"
     },
     {
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source": "MIT News",
-      "date": "2026-12-17"
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "source": "The Decoder",
+      "date": "2026-12-19"
     }
   ]
 }
