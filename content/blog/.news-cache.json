@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-12-20T10:57:39.584Z",
+  "fetchedAt": "2026-12-21T13:19:39.227Z",
   "items": [
     {
-      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "source": "The Decoder",
-      "date": "2026-12-19"
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "link": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv AI",
+      "date": "2026-12-21"
     },
     {
-      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "link": "https://arxiv.org/abs/2612.29452",
+      "source": "arXiv ML",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
       "source": "The Decoder",
       "date": "2026-12-20"
     },
     {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
       "source": "The Decoder",
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     },
     {
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "source": "The Decoder",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "source": "The Decoder",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
       "date": "2026-12-19"
     }
   ]
