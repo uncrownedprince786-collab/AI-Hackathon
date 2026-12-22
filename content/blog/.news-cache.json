@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-21T13:19:39.227Z",
+  "fetchedAt": "2026-12-22T12:51:15.215Z",
   "items": [
     {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "link": "https://arxiv.org/abs/2612.29685",
-      "source": "arXiv AI",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "source": "The Decoder",
       "date": "2026-12-21"
     },
     {
-      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-      "link": "https://arxiv.org/abs/2612.29452",
-      "source": "arXiv ML",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "source": "The Decoder",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-      "source": "The Decoder",
-      "date": "2026-12-20"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "source": "TechCrunch",
-      "date": "2026-12-19"
+      "date": "2026-12-21"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "source": "The Decoder",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "source": "The Decoder",
+      "date": "2026-12-22"
     }
   ]
 }
