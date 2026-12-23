@@ -1,33 +1,33 @@
 {
-  "fetchedAt": "2026-12-22T12:51:15.215Z",
+  "fetchedAt": "2026-12-23T12:31:12.687Z",
   "items": [
     {
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "The Decoder",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
       "source": "The Decoder",
       "date": "2026-12-22"
     },
     {
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "source": "The Decoder",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "link": "https://arxiv.org/abs/2612.35695",
+      "source": "arXiv AI",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "source": "The Decoder",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
       "source": "The Decoder",
       "date": "2026-12-22"
     }
