@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-23T12:31:12.687Z",
+  "fetchedAt": "2026-12-24T12:39:25.986Z",
   "items": [
     {
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "source": "The Decoder",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
@@ -14,22 +14,22 @@
       "date": "2026-12-23"
     },
     {
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "link": "https://arxiv.org/abs/2612.35695",
-      "source": "arXiv AI",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
       "date": "2026-12-23"
     },
     {
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "source": "The Decoder",
-      "date": "2026-12-22"
+      "title": "(Why) Are AI Models Dishonest?",
+      "link": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv AI",
+      "date": "2026-12-24"
     },
     {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "source": "The Decoder",
-      "date": "2026-12-22"
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "link": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv AI",
+      "date": "2026-12-24"
     }
   ]
 }
