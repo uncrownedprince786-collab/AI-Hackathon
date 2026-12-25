@@ -1,15 +1,21 @@
 {
-  "fetchedAt": "2026-12-24T12:39:25.986Z",
+  "fetchedAt": "2026-12-25T12:25:58.889Z",
   "items": [
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
     {
       "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
       "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
       "source": "The Decoder",
       "date": "2026-12-23"
     },
@@ -20,16 +26,10 @@
       "date": "2026-12-23"
     },
     {
-      "title": "(Why) Are AI Models Dishonest?",
-      "link": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv AI",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "link": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv AI",
-      "date": "2026-12-24"
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "date": "2026-12-25"
     }
   ]
 }
