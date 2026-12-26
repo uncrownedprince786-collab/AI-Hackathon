@@ -1,23 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T12:25:58.889Z",
+  "fetchedAt": "2026-12-26T11:48:27.097Z",
   "items": [
-    {
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "source": "The Decoder",
-      "date": "2026-12-25"
-    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "date": "2026-12-24"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "The Decoder",
-      "date": "2026-12-23"
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -26,10 +14,22 @@
       "date": "2026-12-23"
     },
     {
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
       "source": "The Decoder",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "date": "2026-12-22"
     }
   ]
 }
