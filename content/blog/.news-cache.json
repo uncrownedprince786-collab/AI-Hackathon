@@ -1,6 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T11:56:05.143Z",
+  "fetchedAt": "2026-12-28T14:38:54.589Z",
   "items": [
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "source": "The Decoder",
+      "date": "2026-12-27"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -8,26 +14,20 @@
       "date": "2026-12-24"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "date": "2026-12-23"
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "date": "2026-12-28"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "date": "2026-12-24"
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "source": "The Decoder",
+      "date": "2026-12-28"
     },
     {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
       "source": "The Decoder",
       "date": "2026-12-27"
     }
