@@ -1,12 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T14:38:54.589Z",
+  "fetchedAt": "2026-12-29T13:46:32.976Z",
   "items": [
-    {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "source": "The Decoder",
-      "date": "2026-12-27"
-    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -14,22 +8,28 @@
       "date": "2026-12-24"
     },
     {
+      "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+      "link": "https://arxiv.org/abs/2612.41589",
+      "source": "arXiv ML",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "date": "2026-12-28"
+    },
+    {
       "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
       "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
       "source": "The Decoder",
       "date": "2026-12-28"
-    },
-    {
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "source": "The Decoder",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "source": "The Decoder",
-      "date": "2026-12-27"
     }
   ]
 }
