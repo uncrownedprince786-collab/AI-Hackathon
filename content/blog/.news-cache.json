@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-29T13:46:32.976Z",
+  "fetchedAt": "2026-12-30T12:58:47.276Z",
   "items": [
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-24"
+      "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
+      "link": "https://arxiv.org/abs/2612.45533",
+      "source": "arXiv ML",
+      "date": "2026-12-30"
     },
     {
-      "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
-      "link": "https://arxiv.org/abs/2612.41589",
-      "source": "arXiv ML",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "source": "The Decoder",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "source": "The Decoder",
       "date": "2026-12-29"
     },
     {
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "source": "The Decoder",
-      "date": "2026-12-28"
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "date": "2026-12-10"
     },
     {
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "source": "The Decoder",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder",
-      "date": "2026-12-28"
+      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+      "link": "https://arxiv.org/abs/2612.45532",
+      "source": "arXiv ML",
+      "date": "2026-12-30"
     }
   ]
 }
