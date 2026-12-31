@@ -1,10 +1,16 @@
 {
-  "fetchedAt": "2026-12-30T12:58:47.276Z",
+  "fetchedAt": "2026-12-31T13:18:26.476Z",
   "items": [
     {
-      "title": "Erosion Is Not Evidence of Inheritance: Separating Model Imitation from Refusal Behavior in LLMs",
-      "link": "https://arxiv.org/abs/2612.45533",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "link": "https://arxiv.org/abs/2612.47345",
       "source": "arXiv ML",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "source": "The Decoder",
       "date": "2026-12-30"
     },
     {
@@ -14,22 +20,16 @@
       "date": "2026-12-30"
     },
     {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "source": "The Decoder",
-      "date": "2026-12-29"
-    },
-    {
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
       "source": "MIT News",
       "date": "2026-12-10"
     },
     {
-      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
-      "link": "https://arxiv.org/abs/2612.45532",
-      "source": "arXiv ML",
-      "date": "2026-12-30"
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "link": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv AI",
+      "date": "2026-12-31"
     }
   ]
 }
