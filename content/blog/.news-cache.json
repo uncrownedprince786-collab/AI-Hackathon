@@ -1,35 +1,35 @@
 {
-  "fetchedAt": "2026-12-31T13:18:26.476Z",
+  "fetchedAt": "2027-01-01T13:49:43.724Z",
   "items": [
     {
-      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
-      "link": "https://arxiv.org/abs/2612.47345",
-      "source": "arXiv ML",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "When AI agents call, South Korea says it's OK to hang up",
-      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "source": "The Decoder",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "source": "The Decoder",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-      "link": "https://arxiv.org/abs/2612.47207",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "link": "https://arxiv.org/abs/2612.49247",
       "source": "arXiv AI",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv AI",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "link": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv AI",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "source": "The Decoder",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "source": "The Decoder",
+      "date": "2027-01-01"
     }
   ]
 }
